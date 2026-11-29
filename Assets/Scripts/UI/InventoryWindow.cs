@@ -133,13 +133,13 @@ public class InventoryWindow : MonoBehaviour, IUIPanel
         ghost.style.position = Position.Absolute;
         ghost.style.opacity = 0.5f;
         ghost.style.translate = new Translate(Length.Percent(-50), Length.Percent(-50));
-        VisualElement sourceIcon = ghost.Q<VisualElement>("Icon");
+        VisualElement sourceIcon = source.Q<VisualElement>("Icon");
         VisualElement ghostIcon = ghost.Q<VisualElement>("Icon");
         ghostIcon.style.backgroundImage = sourceIcon.style.backgroundImage;
-        ghostIcon.style.left = eventData.position.x;
-        ghostIcon.style.top = eventData.position.y;
+        ghost.style.left = eventData.position.x;
+        ghost.style.top = eventData.position.y;
         root.Add(ghost);
-        Drag.Grab(ghost);
+        Drag.Grab(source);
     }
     private void OnMove(PointerMoveEvent eventData)
     {
