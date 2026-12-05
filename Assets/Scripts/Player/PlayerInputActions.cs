@@ -237,6 +237,33 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                     ""initialStateCheck"": false
                 },
                 {
+                    ""name"": ""Hotkey6"",
+                    ""type"": ""Button"",
+                    ""id"": ""dad4a496-5ed9-45b7-9a4c-452714d67442"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Hotkey7"",
+                    ""type"": ""Button"",
+                    ""id"": ""380aa8d5-59e1-4d54-9390-ee2306ad6aeb"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Hotkey8"",
+                    ""type"": ""Button"",
+                    ""id"": ""a2c46447-b09a-4dc9-8a1c-d93f4d2c9972"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
                     ""name"": ""Close"",
                     ""type"": ""Button"",
                     ""id"": ""6f43dd93-c930-4259-8460-143809da4623"",
@@ -513,6 +540,39 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
+                    ""id"": ""7e820670-a73b-4c29-bf96-464234370c7b"",
+                    ""path"": ""<Keyboard>/6"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Hotkey6"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""a853c402-705a-45e2-a17b-ac994f668004"",
+                    ""path"": ""<Keyboard>/7"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Hotkey7"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""844249e4-e3b9-4713-b8f7-052b8e540f5f"",
+                    ""path"": ""<Keyboard>/8"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Hotkey8"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
                     ""id"": ""bf27d517-d3fc-4466-90bd-ef5d336d4366"",
                     ""path"": ""<Keyboard>/escape"",
                     ""interactions"": """",
@@ -604,6 +664,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         m_PlayerControl_Hotkey3 = m_PlayerControl.FindAction("Hotkey3", throwIfNotFound: true);
         m_PlayerControl_Hotkey4 = m_PlayerControl.FindAction("Hotkey4", throwIfNotFound: true);
         m_PlayerControl_Hotkey5 = m_PlayerControl.FindAction("Hotkey5", throwIfNotFound: true);
+        m_PlayerControl_Hotkey6 = m_PlayerControl.FindAction("Hotkey6", throwIfNotFound: true);
+        m_PlayerControl_Hotkey7 = m_PlayerControl.FindAction("Hotkey7", throwIfNotFound: true);
+        m_PlayerControl_Hotkey8 = m_PlayerControl.FindAction("Hotkey8", throwIfNotFound: true);
         m_PlayerControl_Close = m_PlayerControl.FindAction("Close", throwIfNotFound: true);
         // UI
         m_UI = asset.FindActionMap("UI", throwIfNotFound: true);
@@ -706,6 +769,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
     private readonly InputAction m_PlayerControl_Hotkey3;
     private readonly InputAction m_PlayerControl_Hotkey4;
     private readonly InputAction m_PlayerControl_Hotkey5;
+    private readonly InputAction m_PlayerControl_Hotkey6;
+    private readonly InputAction m_PlayerControl_Hotkey7;
+    private readonly InputAction m_PlayerControl_Hotkey8;
     private readonly InputAction m_PlayerControl_Close;
     /// <summary>
     /// Provides access to input actions defined in input action map "PlayerControl".
@@ -782,6 +848,18 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "PlayerControl/Hotkey5".
         /// </summary>
         public InputAction @Hotkey5 => m_Wrapper.m_PlayerControl_Hotkey5;
+        /// <summary>
+        /// Provides access to the underlying input action "PlayerControl/Hotkey6".
+        /// </summary>
+        public InputAction @Hotkey6 => m_Wrapper.m_PlayerControl_Hotkey6;
+        /// <summary>
+        /// Provides access to the underlying input action "PlayerControl/Hotkey7".
+        /// </summary>
+        public InputAction @Hotkey7 => m_Wrapper.m_PlayerControl_Hotkey7;
+        /// <summary>
+        /// Provides access to the underlying input action "PlayerControl/Hotkey8".
+        /// </summary>
+        public InputAction @Hotkey8 => m_Wrapper.m_PlayerControl_Hotkey8;
         /// <summary>
         /// Provides access to the underlying input action "PlayerControl/Close".
         /// </summary>
@@ -860,6 +938,15 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
             @Hotkey5.started += instance.OnHotkey5;
             @Hotkey5.performed += instance.OnHotkey5;
             @Hotkey5.canceled += instance.OnHotkey5;
+            @Hotkey6.started += instance.OnHotkey6;
+            @Hotkey6.performed += instance.OnHotkey6;
+            @Hotkey6.canceled += instance.OnHotkey6;
+            @Hotkey7.started += instance.OnHotkey7;
+            @Hotkey7.performed += instance.OnHotkey7;
+            @Hotkey7.canceled += instance.OnHotkey7;
+            @Hotkey8.started += instance.OnHotkey8;
+            @Hotkey8.performed += instance.OnHotkey8;
+            @Hotkey8.canceled += instance.OnHotkey8;
             @Close.started += instance.OnClose;
             @Close.performed += instance.OnClose;
             @Close.canceled += instance.OnClose;
@@ -922,6 +1009,15 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
             @Hotkey5.started -= instance.OnHotkey5;
             @Hotkey5.performed -= instance.OnHotkey5;
             @Hotkey5.canceled -= instance.OnHotkey5;
+            @Hotkey6.started -= instance.OnHotkey6;
+            @Hotkey6.performed -= instance.OnHotkey6;
+            @Hotkey6.canceled -= instance.OnHotkey6;
+            @Hotkey7.started -= instance.OnHotkey7;
+            @Hotkey7.performed -= instance.OnHotkey7;
+            @Hotkey7.canceled -= instance.OnHotkey7;
+            @Hotkey8.started -= instance.OnHotkey8;
+            @Hotkey8.performed -= instance.OnHotkey8;
+            @Hotkey8.canceled -= instance.OnHotkey8;
             @Close.started -= instance.OnClose;
             @Close.performed -= instance.OnClose;
             @Close.canceled -= instance.OnClose;
@@ -1184,6 +1280,27 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnHotkey5(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Hotkey6" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnHotkey6(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Hotkey7" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnHotkey7(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Hotkey8" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnHotkey8(InputAction.CallbackContext context);
         /// <summary>
         /// Method invoked when associated input action "Close" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>

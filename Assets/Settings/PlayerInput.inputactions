@@ -151,6 +151,33 @@
                     "initialStateCheck": false
                 },
                 {
+                    "name": "Hotkey6",
+                    "type": "Button",
+                    "id": "dad4a496-5ed9-45b7-9a4c-452714d67442",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Hotkey7",
+                    "type": "Button",
+                    "id": "380aa8d5-59e1-4d54-9390-ee2306ad6aeb",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Hotkey8",
+                    "type": "Button",
+                    "id": "a2c46447-b09a-4dc9-8a1c-d93f4d2c9972",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
                     "name": "Close",
                     "type": "Button",
                     "id": "6f43dd93-c930-4259-8460-143809da4623",
@@ -422,6 +449,39 @@
                     "processors": "",
                     "groups": "",
                     "action": "Hotkey5",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7e820670-a73b-4c29-bf96-464234370c7b",
+                    "path": "<Keyboard>/6",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Hotkey6",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a853c402-705a-45e2-a17b-ac994f668004",
+                    "path": "<Keyboard>/7",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Hotkey7",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "844249e4-e3b9-4713-b8f7-052b8e540f5f",
+                    "path": "<Keyboard>/8",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Hotkey8",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
