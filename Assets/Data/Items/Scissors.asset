@@ -9,11 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e822fc13524ea44195b5c65a5bbceb9, type: 3}
+  m_Script: {fileID: 11500000, guid: 18fdcc5b009809a419b6e3a9eb388f21, type: 3}
   m_Name: Scissors
   m_EditorClassIdentifier: 
-  name: Scissors
-  icon: {fileID: 21300000, guid: c7be68a7be5270940b9170185c39fcb0, type: 3}
+  icon: {fileID: 21300000, guid: 266f7a1f6ed1af24b9b01447f1a22148, type: 3}
   amount: 1
-  price: 150
-  bgColor: {r: 0.9368565, g: 1, b: 0.75786155, a: 1}
+  price: 100
+  bgColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
