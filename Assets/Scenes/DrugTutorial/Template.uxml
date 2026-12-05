@@ -19,7 +19,7 @@
             </ui:VisualElement>
         </ui:VisualElement>
         <ui:VisualElement name="TimeBox" style="flex-grow: 1; position: absolute; width: 300px; height: 300px; top: 337px; left: 1436px; background-color: rgb(95, 255, 94);" />
-        <ui:VisualElement name="Icon1" style="flex-grow: 1; background-color: rgb(133, 0, 0); position: absolute; width: 200px; height: 200px; top: 79px; left: 1345px; background-image: url(&quot;project://database/Assets/Textures/UI/Icon/Navigation/Arrow%20Right.png?fileID=21300000&amp;guid=395800a7c7a30f448b61fb690556100f&amp;type=3#Arrow Right&quot;);" />
-        <ui:VisualElement name="Icon2" style="flex-grow: 1; background-color: rgb(213, 115, 9); position: absolute; width: 200px; height: 200px; top: 99px; left: 1659px; background-image: url(&quot;project://database/Assets/Textures/UI/Icon/Navigation/Arrow%20Left.png?fileID=2800000&amp;guid=8a9605cca7152fc4bbef9451d4171c96&amp;type=3#Arrow Left&quot;);" />
+        <ui:VisualElement name="Icon1" style="flex-grow: 1; background-color: rgb(133, 0, 0); position: absolute; width: 200px; height: 200px; top: 79px; left: 1345px; background-image: url(&quot;project://database/Assets/Textures/UI/Icons/Navigation/Arrow%20Right.png?fileID=21300000&amp;guid=395800a7c7a30f448b61fb690556100f&amp;type=3#Arrow Right&quot;);" />
+        <ui:VisualElement name="Icon2" style="flex-grow: 1; background-color: rgb(213, 115, 9); position: absolute; width: 200px; height: 200px; top: 99px; left: 1659px; background-image: url(&quot;project://database/Assets/Textures/UI/Icons/Navigation/Arrow%20Left.png?fileID=2800000&amp;guid=8a9605cca7152fc4bbef9451d4171c96&amp;type=3#Arrow Left&quot;);" />
     </ui:VisualElement>
 </ui:UXML>

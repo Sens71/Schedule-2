@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="HotPanel" src="project://database/Assets/UI%20Toolkit/Layouts/HotPanel.uxml?fileID=9197481963319205126&amp;guid=dafce4cab3de1714a88b74e9192c2607&amp;type=3#HotPanel" />
+    <ui:VisualElement name="root" picking-mode="Ignore" style="flex-grow: 1; position: absolute; left: 0; top: 0; right: 0; bottom: 0;">
+        <ui:Instance template="HotPanel" picking-mode="Ignore" style="position: absolute; left: 0; bottom: 0; right: 0; top: 0;" />
+    </ui:VisualElement>
+</ui:UXML>
