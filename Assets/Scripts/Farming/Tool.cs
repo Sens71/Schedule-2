@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 public class Tool : MonoBehaviour
 {
     public float workDistance;
+    [SerializeField] private Animator animator;
 
     private PlayerInputActions _inputActions;
 
@@ -20,6 +21,9 @@ public class Tool : MonoBehaviour
 
     void Update()
     {
+        if (_inputActions.PlayerControl.Attack.WasPressedThisFrame())
+            animator.Play("Cut", 0, 0f);
+
         RaycastHit hit;
         Ray screenRay = Camera.main.ScreenPointToRay(new Vector2(Screen.width / 2, Screen.height / 2));
         if (Physics.Raycast(screenRay, out hit, workDistance))
