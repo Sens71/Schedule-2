@@ -9,7 +9,7 @@ public class Hands : MonoBehaviour
     {
         foreach (var slot in slots)
         {
-            if (item == slot.item)
+            if (item == slot.item && slot.model.activeSelf)
             {
                 slot.model.SetActive(true);
             }

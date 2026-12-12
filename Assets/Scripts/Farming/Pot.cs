@@ -31,12 +31,14 @@ public class Pot : MonoBehaviour
             meshRenderer.material.color = Color.white;
         }
     }
-    public void PlantSeed(Plant plant)
+    public bool PlantSeed(Plant plant)
     {   
         if(currentPlant == null)
         {
             currentPlant = Instantiate(plant, point.position, Quaternion.identity);
             meshRenderer.material.color = Color.white;
+            return true;
         }
+        return false;
     }
 }
