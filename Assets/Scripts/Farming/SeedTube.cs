@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class SeedTube : MonoBehaviour
 {
     public SeedItemData seed;
-    public float warpDistance;
+    public float warpDistance = 3;
     [SerializeField] private Animator animator;
     private PlayerInputActions _inputActions;
 

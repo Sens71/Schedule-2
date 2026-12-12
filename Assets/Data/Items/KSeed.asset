@@ -9,11 +9,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e822fc13524ea44195b5c65a5bbceb9, type: 3}
+  m_Script: {fileID: 11500000, guid: b5dc429cf3b2af649bc7d06962a245b5, type: 3}
   m_Name: KSeed
   m_EditorClassIdentifier: 
-  name: K Seed
   icon: {fileID: 21300000, guid: 95eaa62797166a54a9e9b820480c061e, type: 3}
-  amount: 100
+  amount: 97
   price: 10
   bgColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  plants:
+  - {fileID: -5927198954307525835, guid: e2ea55b50dafeaf4b937eda78cfe3ec0, type: 3}
+  - {fileID: -98530099257476433, guid: 80df1e6c02c6246438fa13884f1a0bf0, type: 3}
+  - {fileID: 5515337273849359840, guid: 6662ac34b3a5b194d8afe54b8fc22548, type: 3}
